@@ -181,6 +181,10 @@ de:
     save_term: "Begriff speichern"
     legacy_formats_note: "ohne Sprachcodes"
   user:
+    change_password: "Passwort ändern"
+    confirm_new_password: "Neues Passwort bestätigen"
+    forgot_password: "Passwort vergessen?"
+    new_password: "Neues Passwort"
     bio: Biografie
     fname: Vorname
     lname: Nachname

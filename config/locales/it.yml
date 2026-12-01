@@ -180,6 +180,10 @@ it:
     save_term: "Salva termine"
     legacy_formats_note: "senza identificatori di lingua"
   user:
+    change_password: "Cambia password"
+    confirm_new_password: "Conferma nuova password"
+    forgot_password: "Hai dimenticato la password?"
+    new_password: "Nuova password"
     bio: "Biografia"
     fname: "Nome"
     lname: "Cognome"

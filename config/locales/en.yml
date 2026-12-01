@@ -197,6 +197,10 @@ en:
     save_term: "Save Term"
     legacy_formats_note: "without language identifiers"
   user:
+    change_password: "Change password"
+    confirm_new_password: "Confirm new password"
+    forgot_password: "Forgot your password?"
+    new_password: "New password"
     bio: Biography
     fname: First Name
     lname: Last Name

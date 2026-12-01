@@ -2,6 +2,12 @@
 <%= javascript_include_tag "bootstrap-table/bootstrap-table" %>
 <div class="admin-page admin-users">
   <h1 class="page-title">Manage Users</h1>
+  <% if flash[:reset_link] %>
+    <div class="alert alert-success reset-link">
+      <label for="reset_link_url" class="form-label">Reset link for <%= flash[:reset_link]["user"] %>, valid for <%= distance_of_time_in_words(Devise.reset_password_within) %></label>
+      <input type="text" id="reset_link_url" class="form-control" readonly value="<%= flash[:reset_link]["url"] %>">
+    </div>
+  <% end %>
   <div class="table-responsive">
     <table class="table admin-users-table"
 	   data-toggle="table"
@@ -13,6 +19,7 @@
 	<tr>
 	  <th scope="col">User</th>
 	  <th scope="col">All</th>
+	  <th scope="col">Password</th>
 	  <% Language.supported.each do |l| %>
 	  <th scope="col"><%= t("languages.#{l.id}") %></th>
 	  <% end %>
@@ -31,6 +38,9 @@
 	    <%= form.hidden_field :language_id, value: nil %>
 	    <%= select_tag :role_id, options_for_select([["unassigned", nil]] + Role.where("id <= 2").pluck(:name, :id), glob_l_obj.role_id), onchange: "this.form.submit();", class: "form-select form-select-sm" %>
 	    <% end %>
+	  </td>
+	  <td data-label="Password">
+	    <%= button_to "Reset link", user_reset_link_path(u), method: :post, class: "btn btn-sm btn-outline-secondary" %>
 	  </td>
 	  <% Language.supported.each do |l|
 	     l_obj = l.user_language_roles.where("role_id > 2").find_by(user_id: u.id)

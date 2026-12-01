@@ -197,6 +197,10 @@ sv:
     save_term: "Spara term"
     legacy_formats_note: "utan språkidentifierare"
   user:
+    change_password: "Byt lösenord"
+    confirm_new_password: "Bekräfta nytt lösenord"
+    forgot_password: "Glömt ditt lösenord?"
+    new_password: "Nytt lösenord"
     bio: Biografi
     fname: Förnamn
     lname: Efternamn
