@@ -200,6 +200,10 @@ hi:
     save_term: "शब्द सहेजें"
     legacy_formats_note: "भाषा पहचानकर्ता के बिना"
   user:
+    change_password: "पासवर्ड बदलें"
+    confirm_new_password: "नए पासवर्ड की पुष्टि करें"
+    forgot_password: "पासवर्ड भूल गए?"
+    new_password: "नया पासवर्ड"
     bio: जीवनी
     fname: पहला नाम
     lname: अंतिम नाम

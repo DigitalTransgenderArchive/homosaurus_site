@@ -197,6 +197,10 @@ fr:
     save_term: "Enregistrer le terme"
     legacy_formats_note: "sans identifiants de langue"
   user:
+    change_password: "Changer le mot de passe"
+    confirm_new_password: "Confirmer le nouveau mot de passe"
+    forgot_password: "Mot de passe oublié?"
+    new_password: "Nouveau mot de passe"
     bio: Biographie
     fname: Prénom
     lname: Nom de famille

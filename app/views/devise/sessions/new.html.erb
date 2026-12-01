@@ -13,6 +13,7 @@
             <%= f.label :password, t("user.password"), class: "form-label" %>
             <%= f.password_field :password, autocomplete: "current-password", class: "form-control" %>
           </div>
+          <p><%= link_to t("user.forgot_password"), contact_path %></p>
           <% if devise_mapping.rememberable? %>
             <div class="form-check mb-3">
               <%= check_box_tag :remember_me, "yes", false, class: "form-check-input" %>

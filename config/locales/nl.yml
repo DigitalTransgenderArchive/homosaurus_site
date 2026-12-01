@@ -180,6 +180,10 @@ nl:
     save_term: "Term opslaan"
     legacy_formats_note: "zonder taalcodes"
   user:
+    change_password: "Wachtwoord wijzigen"
+    confirm_new_password: "Bevestig nieuw wachtwoord"
+    forgot_password: "Wachtwoord vergeten?"
+    new_password: "Nieuw wachtwoord"
     bio: "Biografie"
     fname: "Voornaam"
     lname: "Achternaam"

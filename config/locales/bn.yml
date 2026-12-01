@@ -197,6 +197,10 @@ bn:
     save_term: "শব্দ সংরক্ষণ করুন"
     legacy_formats_note: "ভাষা শনাক্তকারী ছাড়া"
   user:
+    change_password: "পাসওয়ার্ড পরিবর্তন করুন"
+    confirm_new_password: "নতুন পাসওয়ার্ড নিশ্চিত করুন"
+    forgot_password: "পাসওয়ার্ড ভুলে গেছেন?"
+    new_password: "নতুন পাসওয়ার্ড"
     bio: জীবনী
     fname: প্রথম নাম
     lname: পদবি

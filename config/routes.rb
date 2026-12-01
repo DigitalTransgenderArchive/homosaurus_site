@@ -52,6 +52,7 @@ Rails.application.routes.draw do
   get '/admin/version/manage' => 'admin#version_manage', as: :version_manage
   get '/admin/users/manage' => 'admin#user_manage', as: :user_manage
   post '/admin/users/update_role' => 'admin#user_update', as: :user_update
+  post '/admin/users/:id/reset_link' => 'admin#user_reset_link', as: :user_reset_link
   post '/admin/version/publish' => 'admin#version_create', as: :version_publish_create
   get '/admin/site/reload' => 'admin#restart_application', as: :restart_application
 

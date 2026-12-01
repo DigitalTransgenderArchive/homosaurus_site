@@ -104,6 +104,13 @@ class AdminController < ApplicationController
     @users = User.all
   end
   # Change the permission for a user in a given language or all
+  def user_reset_link
+    user = User.find(params[:id])
+    token = user.send(:set_reset_password_token)
+    flash[:reset_link] = { "user" => user.username, "url" => edit_user_password_url(reset_password_token: token) }
+    redirect_to user_manage_path
+  end
+
   def user_update
     ulr = params["user_language_role"].to_unsafe_h
     ulr["language_id"] = ulr["language_id"] == '' ? nil : ulr["language_id"]
