@@ -50,14 +50,16 @@ de:
       homosaurus_creator: Schöpfer des Homosaurus-Vokabulars
     acknowledgements_heading: "Danksagung"
     former_members_heading: Ehemalige Mitglieder
+    contributors_heading: "Praktikant:innen, studentische Mitarbeitende und weitere Mitwirkende"
     former_members_intro: 'Das Homosaurus-Kollektiv dankt den ehemaligen Mitgliedern des Kollektivs für ihre Arbeit und ihr Engagement:'
     most_notably: 'Und ganz besonders:'
     gratitude_heading: Dank
-    gratitude_html: 'Das Homosaurus-Kollektiv dankt den großartigen Kooperationspartner:innen: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> sowie <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>. Außerdem danken wir den zahlreichen Nutzer:innen des Homosaurus, die im Laufe der Jahre Begriffe vorgeschlagen und Rückmeldungen gegeben haben. Besonders dankbar sind wir Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel, Cailin Roles und Lydia Willoughby für ihre Beiträge.'
+    gratitude_html: 'Das Homosaurus-Kollektiv dankt den großartigen Kooperationspartner:innen: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> sowie <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>. Außerdem danken wir den zahlreichen Nutzer:innen des Homosaurus, die im Laufe der Jahre Begriffe vorgeschlagen und Rückmeldungen gegeben haben. Besonders dankbar sind wir Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel und Lydia Willoughby für ihre Beiträge.'
     memoriam_heading: In Memoriam
     resources_heading: Ressourcen
     since_year: "Seit %{year}"
     software_development_heading: "Softwareentwicklung"
+    former_developers_heading: "Ehemalige Entwickler:innen"
     resources_intro: Diese Leitfäden (auf Englisch) wurden vom Homosaurus-Kollektiv veröffentlicht und werden irgendwann übersetzt und aktualisiert.
     guide_documentation: Dokumentations- und Implementierungsleitfaden
     guide_profile: Metadaten-Anwendungsprofil

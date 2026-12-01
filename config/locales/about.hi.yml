@@ -50,10 +50,11 @@ hi:
       homosaurus_creator: होमोसॉरस शब्दावली के निर्माता
     acknowledgements_heading: "आभार"
     former_members_heading: पूर्व सदस्य
+    contributors_heading: "प्रशिक्षु, विद्यार्थी कर्मचारी और अन्य योगदानकर्ता"
     former_members_intro: 'होमोसॉरस सामूहिक, सामूहिक के पूर्व सदस्यों के श्रम और लगाव के लिए उन्हें धन्यवाद देना चाहता है:'
     most_notably: 'और विशेष रूप से, खुलकर:'
     gratitude_heading: "कृतज्ञता"
-    gratitude_html: 'होमोसॉरस सामूहिक हमारे शानदार सहयोगियों को धन्यवाद देना चाहता है: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> और <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>। हम होमोसॉरस के कई उपयोगकर्ताओं को भी धन्यवाद देना चाहते हैं जिन्होंने वर्षों से शब्दों का सुझाव दिया है और फ़ीडबैक दिया है। विशेष रूप से, हम उनके योगदान के लिए ओर्ला ईगन, एलिस गैल्विनहिल, एलेन ग्रीनब्लैट, जुनिपर जॉनसन, डी मिशेल, कैलीन रोल्स और लिडिया विलोबी के आभारी हैं।'
+    gratitude_html: 'होमोसॉरस सामूहिक हमारे शानदार सहयोगियों को धन्यवाद देना चाहता है: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> और <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>। हम होमोसॉरस के कई उपयोगकर्ताओं को भी धन्यवाद देना चाहते हैं जिन्होंने वर्षों से शब्दों का सुझाव दिया है और फ़ीडबैक दिया है। विशेष रूप से, हम उनके योगदान के लिए ओर्ला ईगन, एलिस गैल्विनहिल, एलेन ग्रीनब्लैट, जुनिपर जॉनसन, डी मिशेल और लिडिया विलोबी के आभारी हैं।'
     memoriam_heading: स्मृति में
     memoriam_html: |-
       <p><strong>वाल्टर <q>कैट</q> वॉकर</strong> ने 2004 से 2020 में अपनी असामयिक मृत्यु तक लॉस एंजिल्स, कैलिफोर्निया में लोयोला मैरीमाउंट यूनिवर्सिटी में हेड कैटलॉगिंग लाइब्रेरियन के रूप में कार्य किया। वह अमेरिकन लाइब्रेरी एसोसिएशन के गे लेस्बियन बाइसेक्सुअल ट्रांसजेंडर राउंडटेबल (<a href="https://www.ala.org/rrt">ALA GLBTRT</a>) के डायरेक्टर-एट-लार्ज भी थे और उन्होंने यूएससी लाइब्रेरीज़ में <a href="https://one.usc.edu/">ONE National Gay &amp; Lesbian Archives</a> में 25 वर्षों तक स्वेच्छा से काम किया।</p>
@@ -66,6 +67,7 @@ hi:
     resources_heading: संसाधन
     since_year: "%{year} से"
     software_development_heading: "सॉफ़्टवेयर विकास"
+    former_developers_heading: "पूर्व डेवलपर"
     resources_intro: ये मार्गदर्शिकाएँ (अंग्रेजी में) होमोसॉरस सामूहिक द्वारा प्रकाशित की गई थीं और आगे चलकर इनका अनुवाद और अपडेट किया जाएगा।
     guide_documentation: दस्तावेज़ीकरण और कार्यान्वयन मार्गदर्शिका
     guide_profile: मेटाडेटा अनुप्रयोग प्रोफ़ाइल

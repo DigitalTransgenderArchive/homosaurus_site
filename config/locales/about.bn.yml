@@ -50,10 +50,11 @@ bn:
       homosaurus_creator: হোমোসরাস শব্দভাণ্ডারের নির্মাতা
     acknowledgements_heading: "স্বীকৃতি"
     former_members_heading: সাবেক সদস্যবৃন্দ
+    contributors_heading: "শিক্ষানবিশ, শিক্ষার্থী কর্মী ও অন্যান্য অবদানকারী"
     former_members_intro: 'হোমোসরাস কালেকটিভ, কালেকটিভের সাবেক সদস্যদের শ্রম ও ভালোবাসার জন্য তাদের ধন্যবাদ জানাতে চায়:'
     most_notably: 'এবং বিশেষভাবে, সোচ্চারে:'
     gratitude_heading: কৃতজ্ঞতা
-    gratitude_html: 'হোমোসরাস কালেকটিভ আমাদের চমৎকার সহযোগীদের ধন্যবাদ জানাতে চায়: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> এবং <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>। আমরা হোমোসরাসের অনেক ব্যবহারকারীকে ধন্যবাদ জানাতে চাই যারা বছরের পর বছর ধরে পদ প্রস্তাব করেছেন এবং মতামত প্রদান করেছেন। বিশেষ করে, আমরা Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel, Cailin Roles এবং Lydia Willoughby-র প্রতি তাদের অবদানের জন্য কৃতজ্ঞ।'
+    gratitude_html: 'হোমোসরাস কালেকটিভ আমাদের চমৎকার সহযোগীদের ধন্যবাদ জানাতে চায়: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> এবং <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>। আমরা হোমোসরাসের অনেক ব্যবহারকারীকে ধন্যবাদ জানাতে চাই যারা বছরের পর বছর ধরে পদ প্রস্তাব করেছেন এবং মতামত প্রদান করেছেন। বিশেষ করে, আমরা Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel এবং Lydia Willoughby-র প্রতি তাদের অবদানের জন্য কৃতজ্ঞ।'
     memoriam_heading: স্মরণে
     memoriam_html: |-
       <p><strong>ওয়াল্টার <q>ক্যাট</q> ওয়াকার</strong> 2004 সাল থেকে 2020 সালে তার অকাল মৃত্যু পর্যন্ত ক্যালিফোর্নিয়ার লস অ্যাঞ্জেলেসের লয়োলা মেরিমাউন্ট ইউনিভার্সিটিতে প্রধান ক্যাটালগিং লাইব্রেরিয়ান হিসেবে দায়িত্ব পালন করেন। এছাড়াও তিনি আমেরিকান লাইব্রেরি অ্যাসোসিয়েশনের গে লেসবিয়ান বাইসেক্সুয়াল ট্রান্সজেন্ডার রাউন্ডটেবিল (<a href="https://www.ala.org/rrt">ALA GLBTRT</a>)-এর একজন ডিরেক্টর-এট-লার্জ ছিলেন এবং তিনি 25 বছর ধরে USC লাইব্রেরিতে <a href="https://one.usc.edu/">ONE National Gay &amp; Lesbian Archives</a>-এ স্বেচ্ছাসেবক ছিলেন।</p>
@@ -66,6 +67,7 @@ bn:
     resources_heading: সম্পদ
     since_year: "%{year} থেকে"
     software_development_heading: "সফটওয়্যার উন্নয়ন"
+    former_developers_heading: "সাবেক ডেভেলপারবৃন্দ"
     resources_intro: এই নির্দেশিকাগুলি (ইংরেজিতে) হোমোসরাস কালেকটিভ প্রকাশ করেছিল এবং ভবিষ্যতে এগুলি অনূদিত ও হালনাগাদ করা হবে।
     guide_documentation: ডকুমেন্টেশন ও বাস্তবায়ন নির্দেশিকা
     guide_profile: মেটাডেটা অ্যাপ্লিকেশন প্রোফাইল
