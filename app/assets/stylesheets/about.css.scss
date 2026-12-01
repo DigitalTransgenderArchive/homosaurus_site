@@ -180,10 +180,12 @@ div#about {
 
     p {
       margin: 0 0 0.75rem;
+      text-align: center;
     }
 
     ul.member-grid {
       display: flex;
+      justify-content: center;
       margin: 0;
     }
   }

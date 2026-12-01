@@ -50,10 +50,11 @@ sv:
       homosaurus_creator: skapare av vokabulären Homosaurus
     acknowledgements_heading: "Tackord"
     former_members_heading: Tidigare medlemmar
+    contributors_heading: "Praktikanter, studentmedarbetare och andra bidragsgivare"
     former_members_intro: 'Homosaurus-kollektivet vill tacka de tidigare medlemmarna i kollektivet för deras arbete och engagemang:'
     most_notably: 'Och särskilt, med hög röst:'
     gratitude_heading: "Tacksamhet"
-    gratitude_html: 'Homosaurus-kollektivet vill tacka våra fantastiska samarbetspartner: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> och <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>. Vi vill också tacka de många användarna av Homosaurus som har föreslagit termer och gett feedback genom åren. Särskilt tacksamma är vi mot Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel, Cailin Roles och Lydia Willoughby för deras bidrag.'
+    gratitude_html: 'Homosaurus-kollektivet vill tacka våra fantastiska samarbetspartner: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> och <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>. Vi vill också tacka de många användarna av Homosaurus som har föreslagit termer och gett feedback genom åren. Särskilt tacksamma är vi mot Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel och Lydia Willoughby för deras bidrag.'
     memoriam_heading: Till minne av
     memoriam_html: |-
       <p><strong>Walter <q>Cat</q> Walker</strong> var ansvarig katalogisatör vid Loyola Marymount University i Los Angeles, Kalifornien från 2004 fram till sin för tidiga död 2020. Han var också en director-at-large för American Library Associations Gay Lesbian Bisexual Transgender Roundtable (<a href="https://www.ala.org/rrt">ALA GLBTRT</a>) och han volontärarbetade vid <a href="https://one.usc.edu/">ONE National Gay &amp; Lesbian Archives</a> vid USC Libraries i 25 år.</p>
@@ -66,6 +67,7 @@ sv:
     resources_heading: Resurser
     since_year: "Sedan %{year}"
     software_development_heading: "Mjukvaruutveckling"
+    former_developers_heading: "Tidigare utvecklare"
     resources_intro: Dessa guider (på engelska) publicerades av Homosaurus-kollektivet och kommer så småningom att översättas och uppdateras.
     guide_documentation: Guide för dokumentation och implementering
     guide_profile: Applikationsprofil för metadata

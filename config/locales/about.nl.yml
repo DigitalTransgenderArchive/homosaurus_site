@@ -50,14 +50,16 @@ nl:
       homosaurus_creator: bedenker van de Homosaurus
     acknowledgements_heading: Dankwoord
     former_members_heading: Voormalige leden
+    contributors_heading: "Stagiairs, studentmedewerkers en andere bijdragers"
     former_members_intro: 'Het Homosaurus Collectief wil de voormalige leden van het Collectief bedanken voor hun inzet en toewijding:'
     most_notably: 'En met name en luid en duidelijk:'
     gratitude_heading: Dank
-    gratitude_html: 'Het Homosaurus Collectief wil graag onze geweldige partners bedanken: <a href="https://www.asexuality.org/">AVEN</a>, the <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, the <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> en het <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>. We willen ook graag de vele gebruikers van de Homosaurus bedanken die door de jaren heen termen hebben voorgesteld en feedback hebben gegeven. We zijn met name dankbaar aan Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel, Cailin Roles en Lydia Willoughby voor hun bijdragen.'
+    gratitude_html: 'Het Homosaurus Collectief wil graag onze geweldige partners bedanken: <a href="https://www.asexuality.org/">AVEN</a>, the <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, the <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> en het <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>. We willen ook graag de vele gebruikers van de Homosaurus bedanken die door de jaren heen termen hebben voorgesteld en feedback hebben gegeven. We zijn met name dankbaar aan Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel en Lydia Willoughby voor hun bijdragen.'
     memoriam_heading: In memoriam
     resources_heading: Bronnen
     since_year: "Sinds %{year}"
     software_development_heading: "Softwareontwikkeling"
+    former_developers_heading: "Voormalige ontwikkelaars"
     resources_intro: Deze handleidingen (in het Engels) zijn gepubliceerd door het Homosaurus Collectief en worden uiteindelijk vertaald en bijgewerkt.
     guide_documentation: Documentatie- en implementatiehandleiding
     guide_profile: Metadata-applicatieprofiel

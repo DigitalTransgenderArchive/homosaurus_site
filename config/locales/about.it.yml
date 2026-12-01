@@ -50,10 +50,11 @@ it:
       homosaurus_creator: creatore del vocabolario Homosaurus
     acknowledgements_heading: Ringraziamenti
     former_members_heading: Ex componenti
+    contributors_heading: "Tirocinanti, personale studentesco e altre persone che hanno contribuito"
     former_members_intro: 'Il Collettivo Homosaurus ringrazia le persone che hanno fatto parte del Collettivo per il loro lavoro e il loro affetto:'
     most_notably: 'E soprattutto, a gran voce:'
     gratitude_heading: Gratitudine
-    gratitude_html: 'Il Collettivo Homosaurus ringrazia le sue splendide collaborazioni: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> e <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>. Ringraziamo anche le molte persone che usano Homosaurus e che nel corso degli anni hanno proposto termini e dato riscontri. In particolare siamo grati a Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel, Cailin Roles e Lydia Willoughby per i loro contributi.'
+    gratitude_html: 'Il Collettivo Homosaurus ringrazia le sue splendide collaborazioni: <a href="https://www.asexuality.org/">AVEN</a>, <a href="https://blacklesbianarchives.substack.com/">Black Lesbian Archives</a>, <a href="https://www.colage.org/">COLAGE</a>, <a href="https://interactadvocates.org/">InterACT</a>, <a href="https://leatherarchives.org/">Leather Archives &amp; Museum</a> e <a href="https://swahpca.wordpress.com/">Sex Work Activist Histories Project</a>. Ringraziamo anche le molte persone che usano Homosaurus e che nel corso degli anni hanno proposto termini e dato riscontri. In particolare siamo grati a Orla Egan, Alice Galvinhill, Ellen Greenblatt, Juniper Johnson, Dee Michel e Lydia Willoughby per i loro contributi.'
     memoriam_heading: In memoria
     memoriam_html: |-
       <p><strong>Walter <q>Cat</q> Walker</strong> è stato responsabile della catalogazione presso la Loyola Marymount University di Los Angeles, in California, dal 2004 fino alla sua prematura scomparsa nel 2020. Era inoltre Director-at-Large della Gay Lesbian Bisexual Transgender Roundtable dell’American Library Association (<a href="https://www.ala.org/rrt">ALA GLBTRT</a>) e per 25 anni ha prestato volontariato presso gli <a href="https://one.usc.edu/">ONE National Gay &amp; Lesbian Archives</a> delle USC Libraries.</p>
@@ -66,6 +67,7 @@ it:
     resources_heading: Risorse
     since_year: "Dal %{year}"
     software_development_heading: "Sviluppo software"
+    former_developers_heading: "Ex componenti"
     resources_intro: Queste guide (in inglese) sono state pubblicate dal Collettivo Homosaurus e verranno tradotte e aggiornate in futuro.
     guide_documentation: Guida alla documentazione e all’implementazione
     guide_profile: Profilo di applicazione dei metadati
