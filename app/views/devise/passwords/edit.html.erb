@@ -1,0 +1,25 @@
+<% @page_title = t("user.change_password") %>
+<div id="static_holder" class="container-fluid contact-us">
+  <div class="row">
+    <div class="col-12 static_holder_content_container">
+      <div id="static_holder_content" class="static_holder_content">
+        <h1 class="page-title"><%= t("user.change_password") %></h1>
+        <%= form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :put, id: "login_form" }) do |f| %>
+          <%= render "devise/shared/error_messages", resource: resource %>
+          <%= f.hidden_field :reset_password_token %>
+          <div class="mb-3">
+            <%= f.label :password, t("user.new_password"), class: "form-label" %>
+            <%= f.password_field :password, autofocus: true, autocomplete: "new-password", class: "form-control" %>
+          </div>
+          <div class="mb-3">
+            <%= f.label :password_confirmation, t("user.confirm_new_password"), class: "form-label" %>
+            <%= f.password_field :password_confirmation, autocomplete: "new-password", class: "form-control" %>
+          </div>
+          <div class="login-actions">
+            <%= f.submit t("user.change_password"), class: "btn", id: "contact_submit" %>
+          </div>
+        <% end %>
+      </div>
+    </div>
+  </div>
+</div>
